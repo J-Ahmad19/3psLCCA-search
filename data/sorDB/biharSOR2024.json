@@ -1,0 +1,21 @@
+[
+    {
+        "sheetName": "Foundation",
+        "currency": "INR",
+        "type": "excavation",
+        "data": [
+            {
+                "Type of material": "All type(manual) (0 to 1.5m)",
+                "Unit": "cum",
+                "Rate": "239",
+                "Carbon Emission Factor": "1"
+            },
+            {
+                "Type of material": "All type(manual) (1.5 to 3.0m)",
+                "Unit": "cum",
+                "Rate": "262.9",
+                "Carbon Emission Factor": "1"
+            }
+        ]
+    }
+]

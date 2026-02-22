@@ -1,0 +1,62 @@
+[
+    {
+        "sheetName": "Foundation",
+        "type": "Excavation",
+        "data": [
+            {
+                "name": "Soft Rock (Above 6 m)",
+                "quantity": 1,
+                "unit": "cum",
+                "rate": 724.1,
+                "rate_src": "Maha PWD SOR",
+                "carbon_emission": "not_available",
+                "carbon_emission_units": "not_available",
+                "conversion_factor": "not_available",
+                "carbon_emission_src": "not_available",
+                "recycleable": "Non-recyclable"
+            },
+            {
+                "name": "Hard Rock (Blasting) (0 to 1.5m)",
+                "quantity": 1232,
+                "unit": "cum",
+                "rate": 1232,
+                "rate_src": "Maha PWD SOR",
+                "carbon_emission": "not_available",
+                "carbon_emission_units": "not_available",
+                "conversion_factor": "not_available",
+                "carbon_emission_src": "not_available",
+                "recycleable": "Non-recyclable"
+            }
+        ]
+    },
+    {
+        "sheetName": "Sub-Structure",
+        "type": "Pier",
+        "data": [
+            {
+                "name": "Steel Rebar (Fe500)",
+                "quantity": 2,
+                "unit": "MT",
+                "rate": 88341,
+                "rate_src": "Maha PWD SOR",
+                "carbon_emission": 2.6,
+                "carbon_emission_units": "kgCO\u2082e/kg",
+                "conversion_factor": 1000,
+                "carbon_emission_src": "IFC",
+                "recycleable": "Recyclable"
+            },
+            {
+                "name": "Concreting in Pier(M20) (12.5 to 15m)",
+                "quantity": 3,
+                "unit": "cum",
+                "rate": 9705.6,
+                "rate_src": "Maha PWD SOR",
+                "carbon_emission": 0.11,
+                "carbon_emission_units": "kgCO\u2082e/kg",
+                "conversion_factor": 2400,
+                "carbon_emission_src": "IFC",
+                "recycleable": "Recyclable"
+            }
+        ]
+    }
+]

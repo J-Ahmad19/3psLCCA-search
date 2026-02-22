@@ -1,0 +1,35 @@
+{
+    "India": {
+        "currency": "INR",
+        "sor": [
+            {
+                "state": "Bihar",
+                "department": "PWD",
+                "year": 2024,
+                "name": "Bihar SOR 2024",
+                "path": "/data/sorDB/biharSOR2024.json"
+            },
+            {
+                "state": "Custom",
+                "department": "Custom",
+                "year": 2026,
+                "name": "BIHAR",
+                "path": "data/sorDB/BIHAR.json"
+            },
+            {
+                "state": "Custom",
+                "department": "Custom",
+                "year": 2026,
+                "name": "mumbai",
+                "path": "data/sorDB/mumbai.json"
+            },
+            {
+                "state": "Custom",
+                "department": "Upload",
+                "year": 2026,
+                "name": "mumbai sor",
+                "path": "data/sorDB/mumbai_sor.json"
+            }
+        ]
+    }
+}

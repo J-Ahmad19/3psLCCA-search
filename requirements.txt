@@ -1,0 +1,3 @@
+PySide6
+pandas      #  pandas to read the Excel file
+openpyxl    # Required by pandas to read .xlsx files
